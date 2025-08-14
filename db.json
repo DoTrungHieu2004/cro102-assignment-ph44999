@@ -1,0 +1,99 @@
+{
+  "users": [
+    {
+      "id": "e56d",
+      "username": "Hieu10",
+      "email": "hieu10@example.com",
+      "password": "Hieu10plus",
+      "avatar": "https://api.dicebear.com/7.x/pixel-art/png?seed=Hieu10"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "1",
+      "name": ".pdf",
+      "description": "Portable Document Format",
+      "releaseYear": 1993,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/PDF_file_icon.svg/400px-PDF_file_icon.svg.png?20220802235851",
+      "category": "Tài liệu"
+    },
+    {
+      "id": "2",
+      "name": ".jpeg",
+      "description": "Joint Photographic Experts Group",
+      "releaseYear": 1992,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/JPEG_format_logo.svg/250px-JPEG_format_logo.svg.png",
+      "category": "Ảnh"
+    },
+    {
+      "id": "3",
+      "name": ".mp4",
+      "description": "MPEG-4 Part 14",
+      "releaseYear": 2001,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTB9NoUwJeyHnubzqUx9ztBxUGqaYJ88oTsQ&s",
+      "category": "Video"
+    },
+    {
+      "id": "4",
+      "name": ".zip",
+      "description": "Zipped File",
+      "releaseYear": 1993,
+      "image": "https://www.shutterstock.com/image-vector/zip-file-folder-icon-zipped-600nw-2434498839.jpg",
+      "category": "Lưu trữ"
+    },
+    {
+      "name": ".doc",
+      "description": "Word Document",
+      "releaseYear": "1983",
+      "image": "https://t1.gstatic.com/licensed-image?q=tbn:ANd9GcQuqkKHBs70oTdbHeubZOOEqPtycx-fYcC_47Q2k9uk74dbDy6jxj1v3caz_zmnguyw",
+      "category": "Tài liệu",
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "name": ".png",
+      "description": "Portable Network Graphics",
+      "releaseYear": 1996,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/PNG_transparency_demonstration_1.png/500px-PNG_transparency_demonstration_1.png",
+      "category": "Ảnh"
+    },
+    {
+      "id": "7396",
+      "name": ".svg",
+      "description": "Scalable Vector Graphics",
+      "releaseYear": 1999,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/SVG_Logo.svg/250px-SVG_Logo.svg.png",
+      "category": "Đồ họa vector"
+    },
+    {
+      "id": "c97b",
+      "name": ".swf",
+      "description": "Small Web Format",
+      "releaseYear": 1996,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Flash_Player_34_SWF_icon.png/250px-Flash_Player_34_SWF_icon.png",
+      "category": "Do hoa vector"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Tài liệu"
+    },
+    {
+      "id": "2",
+      "name": "Ảnh"
+    },
+    {
+      "id": "3",
+      "name": "Video"
+    },
+    {
+      "id": "4",
+      "name": "Lưu trữ"
+    },
+    {
+      "id": "5",
+      "name": "Đồ họa vector"
+    }
+  ]
+}
